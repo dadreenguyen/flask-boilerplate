@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 # @Author: ubuntu
 # @Date:   2021-04-22 08:31:53
-# @Last Modified by:   ubuntu
-# @Last Modified time: 2021-04-23 05:41:16
+# @Last Modified by:   whisky
+# @Last Modified time: 2021-05-03 15:21:50
 
 
 class Config(object):
@@ -30,7 +30,8 @@ class ConfigDevelopment(Config):
     --only for development and testing--
     """
 
-    SQLALCHEMY_DATABASE_URI = 'mysql://dev_user:dev_password@localhost/dev_db?use_unicode=1&charset=utf8'
+    #SQLALCHEMY_DATABASE_URI = 'mysql://dev_user:dev_password@localhost/dev_db?use_unicode=1&charset=utf8'
+    SQLALCHEMY_DATABASE_URI = 'mysql://db_dev_user:123123@localhost/db_dev?use_unicode=1&charset=utf8'
     SQLALCHEMY_TRACK_MODIFICATIONS = False
 
 
